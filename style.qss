@@ -1,0 +1,144 @@
+/* NetPulse - Koyu tema (siyah zemin, mavi / turkuaz vurgular) */
+
+/* Arka plan: siyaha yakın, sol tarafta hafif mavi ışık */
+#central {
+    background-color: qradialgradient(cx:0, cy:0.55, radius:0.75, fx:0, fy:0.55,
+                                      stop:0 #0f1d55, stop:0.55 #0a0b12, stop:1 #08080a);
+}
+
+QLabel {
+    color: #f4f4f6;
+    background: transparent;
+}
+
+/* Üst başlık */
+#brand {
+    font-size: 15px;
+    font-weight: bold;
+    color: #22d3ee;
+    letter-spacing: 1px;
+}
+
+#pageTitle {
+    font-size: 32px;
+    font-weight: 600;
+    color: #f4f4f6;
+}
+
+#muted {
+    font-size: 12px;
+    color: #8b8b95;
+}
+
+/* Kartlar */
+#card {
+    background-color: #111114;
+    border: 1px solid #232328;
+    border-radius: 18px;
+}
+
+#iconBox {
+    background-color: #1c1c21;
+    border: 1px solid #2a2a30;
+    border-radius: 10px;
+    color: #e4e4ea;
+    font-family: "Segoe Fluent Icons", "Segoe MDL2 Assets", "Segoe UI Symbol";
+    font-size: 20px;
+}
+
+#cardTitle {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#cardTitleSmall {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#smallTitle {
+    font-size: 12px;
+    color: #c9c9d1;
+}
+
+#valueBlue {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2f7bff;
+}
+
+#valueTurquoise {
+    font-size: 22px;
+    font-weight: bold;
+    color: #22d3ee;
+}
+
+/* Hap (pill) şeklindeki durum etiketleri */
+#statusPill {
+    font-size: 12px;
+    font-weight: 600;
+    color: #8b8b95;
+    padding: 8px 14px;
+    background-color: #111114;
+    border: 1px solid #2a2a30;
+    border-radius: 10px;
+}
+
+#qualityPill {
+    font-size: 11px;
+    font-weight: 600;
+    color: #8b8b95;
+    padding: 4px 10px;
+    background-color: #1c1c21;
+    border-radius: 8px;
+}
+
+#qualityValue {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Dikey bağlantı kalitesi çubuğu: üstte mavi, altta turuncu */
+QProgressBar {
+    background-color: #1c1c21;
+    border: none;
+    border-radius: 11px;
+}
+
+QProgressBar::chunk {
+    border-radius: 11px;
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                      stop:0 #2f7bff, stop:0.55 #6d5bd0, stop:1 #fb6b2c);
+}
+
+/* Ping adresi girişi ve buton */
+QLineEdit {
+    background-color: #111114;
+    color: #f4f4f6;
+    border: 1px solid #2a2a30;
+    border-radius: 10px;
+    padding: 8px 12px;
+    selection-background-color: #2f7bff;
+}
+
+QLineEdit:focus {
+    border: 1px solid #22d3ee;
+}
+
+QPushButton {
+    background-color: #111114;
+    color: #f4f4f6;
+    font-weight: 600;
+    border: 1px solid #2a2a30;
+    border-radius: 10px;
+    padding: 8px 16px;
+}
+
+QPushButton:hover {
+    border: 1px solid #2f7bff;
+    color: #22d3ee;
+}
+
+QPushButton:pressed {
+    background-color: #1c1c21;
+}
